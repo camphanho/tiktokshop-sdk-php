@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"ls -la \\\"/home/camph/htdocs/tiktokshop-php/composer.lock\\\" \\\"/home/camph/htdocs/tiktokshop-php/vendor\\\"\",\"timeout\":120000,\"description\":\"Check for lockfile and installed dependencies\",\"run...",
+  "error": "Exit code 2\nls: cannot access '/home/camph/htdocs/tiktokshop-php/composer.lock': No such file or directory\nls: cannot access '/home/camph/htdocs/tiktokshop-php/vendor': No such file or directory",
+  "timestamp": "2026-04-30T03:39:58.807Z",
+  "retry_count": 1
+}

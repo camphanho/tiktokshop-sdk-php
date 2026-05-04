@@ -1,0 +1,53 @@
+{
+  "updatedAt": "2026-04-30T04:38:33.010Z",
+  "missions": [
+    {
+      "id": "session:687f8a03-1619-467c-824a-9e655b28707b:none",
+      "source": "session",
+      "name": "none",
+      "objective": "Session mission",
+      "createdAt": "2026-04-30T04:37:05.354Z",
+      "updatedAt": "2026-04-30T04:38:33.010Z",
+      "status": "done",
+      "workerCount": 1,
+      "taskCounts": {
+        "total": 1,
+        "pending": 0,
+        "blocked": 0,
+        "inProgress": 0,
+        "completed": 1,
+        "failed": 0
+      },
+      "agents": [
+        {
+          "name": "executor:a076a95",
+          "role": "executor",
+          "ownership": "a076a95c7cb47179c",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-30T04:38:33.010Z"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "session-start:a076a95c7cb47179c:2026-04-30T04:37:05.354Z",
+          "at": "2026-04-30T04:37:05.354Z",
+          "kind": "update",
+          "agent": "executor:a076a95",
+          "detail": "started executor:a076a95",
+          "sourceKey": "session-start:a076a95c7cb47179c"
+        },
+        {
+          "id": "session-stop:a076a95c7cb47179c:2026-04-30T04:38:33.010Z",
+          "at": "2026-04-30T04:38:33.010Z",
+          "kind": "completion",
+          "agent": "executor:a076a95",
+          "detail": "completed",
+          "sourceKey": "session-stop:a076a95c7cb47179c"
+        }
+      ]
+    }
+  ]
+}

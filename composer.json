@@ -1,0 +1,33 @@
+{
+  "name": "camphanho/tiktokshop-sdk-php",
+  "description": "PHP-first TikTok Shop SDK with versioned API parity from the Node SDK",
+  "type": "library",
+  "license": "Apache-2.0",
+  "require": {
+    "php": ">=7.4",
+    "ext-json": "*",
+    "guzzlehttp/guzzle": "^7.3|^6.5"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^8|^9"
+  },
+  "autoload": {
+    "psr-4": {
+      "CamPhanHo\\TiktokShop\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "CamPhanHo\\TiktokShop\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "generate": "php build/generate-php-sdk.php",
+    "test": "vendor/bin/phpunit"
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-master": "3.0.x-dev"
+    }
+  }
+}

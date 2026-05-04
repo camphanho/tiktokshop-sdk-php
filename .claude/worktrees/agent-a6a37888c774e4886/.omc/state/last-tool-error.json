@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"find \\\"/home/camph/htdocs/tiktokshop-php/src/Api\\\" -maxdepth 1 -type f -name \\\"*Api.php\\\" | sort | xargs -n 5 basename\",\"timeout\":120000,\"description\":\"List generated PHP API class files\",...",
+  "error": "Exit code 123\nbasename: extra operand ‘/home/camph/htdocs/tiktokshop-php/src/Api/analyticsV202409Api.php’\nTry 'basename --help' for more information.\nbasename: extra operand ‘/home/camph/htdocs/tiktokshop-php/src/Api/analyticsV202512Api.php’\nTry 'basename --help' for more information.\nbasename: extra operand ‘/home/camph/htdocs/tiktokshop-php/src/Api/customerServiceV202309Api.php’\nTry 'basename --help' for more information.\nbasename: extra operand ‘/home/camph/htdocs/tiktokshop-php/src/Api/dataR...",
+  "timestamp": "2026-04-30T05:02:08.602Z",
+  "retry_count": 3
+}

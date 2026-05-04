@@ -1,0 +1,53 @@
+{
+  "updatedAt": "2026-05-01T04:19:40.045Z",
+  "missions": [
+    {
+      "id": "session:687f8a03-1619-467c-824a-9e655b28707b:none",
+      "source": "session",
+      "name": "none",
+      "objective": "Session mission",
+      "createdAt": "2026-05-01T04:17:50.793Z",
+      "updatedAt": "2026-05-01T04:19:40.045Z",
+      "status": "done",
+      "workerCount": 1,
+      "taskCounts": {
+        "total": 1,
+        "pending": 0,
+        "blocked": 0,
+        "inProgress": 0,
+        "completed": 1,
+        "failed": 0
+      },
+      "agents": [
+        {
+          "name": "code-reviewer:aabcb1b",
+          "role": "code-reviewer",
+          "ownership": "aabcb1b6be3d00cc0",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-01T04:19:40.045Z"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "session-start:aabcb1b6be3d00cc0:2026-05-01T04:17:50.793Z",
+          "at": "2026-05-01T04:17:50.793Z",
+          "kind": "update",
+          "agent": "code-reviewer:aabcb1b",
+          "detail": "started code-reviewer:aabcb1b",
+          "sourceKey": "session-start:aabcb1b6be3d00cc0"
+        },
+        {
+          "id": "session-stop:aabcb1b6be3d00cc0:2026-05-01T04:19:40.045Z",
+          "at": "2026-05-01T04:19:40.045Z",
+          "kind": "completion",
+          "agent": "code-reviewer:aabcb1b",
+          "detail": "completed",
+          "sourceKey": "session-stop:aabcb1b6be3d00cc0"
+        }
+      ]
+    }
+  ]
+}

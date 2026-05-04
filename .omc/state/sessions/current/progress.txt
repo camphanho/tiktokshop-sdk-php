@@ -1,0 +1,10 @@
+2026-04-30 Ralph session started for full replacement of the PHP SDK.
+- Goal: replace the current PHP SDK with a PHP-first SDK aligned to nodejs_sdk.
+- Constraints: full parity target, no backward compatibility with the current PHP SDK, user preferred PHP-first public API.
+- Current findings: existing SDK is manual resource-based; nodejs_sdk is versioned/generated with config/client/token cores.
+- Implemented new SDK core: TikTokShopClient, ApiRegistry, ClientConfig, Credentials, RequestSigner, HttpTransport, RequestContext, ApiException.
+- Added token helpers: src/Auth/AccessToken.php and src/Auth/AccessTokenTool.php.
+- Added generated API surface: build/generate-php-sdk.php now emits src/Api/*Api.php from nodejs_sdk/api/*Api.ts and preserves special handling for productV202309Api.
+- Replaced README and test suite with the new contract; removed legacy source/tests tied to Client/Resource magic architecture.
+- Verification: composer install, composer dump-autoload, php build/generate-php-sdk.php, php vendor/bin/phpunit => OK (7 tests, 11 assertions).
+- Learned pattern: generated parity should preserve exact Node filename casing because parity is checked mechanically against nodejs_sdk/api.

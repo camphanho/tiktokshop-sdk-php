@@ -1,0 +1,7 @@
+{
+  "tool_name": "Read",
+  "tool_input_preview": "{\"file_path\":\"/home/camph/htdocs/tiktokshop-php/src/README.md\",\"offset\":1,\"limit\":1,\"pages\":\"1\"}",
+  "error": "File does not exist. Note: your current working directory is /home/camph/htdocs/tiktokshop-php/.claude/worktrees/agent-ae8426d94c5fa7305.",
+  "timestamp": "2026-04-30T03:46:57.492Z",
+  "retry_count": 1
+}

@@ -1,0 +1,7 @@
+{
+  "tool_name": "mcp__plugin_oh-my-claudecode_t__lsp_diagnostics",
+  "tool_input_preview": "{\"file\":\"/home/camph/htdocs/tiktokshop-php/.claude/worktrees/agent-a3cc1c441b550641b/tests/ClientTest.php\",\"severity\":\"error\"}",
+  "error": "Language server 'intelephense' not found.\nInstall with: npm install -g intelephense",
+  "timestamp": "2026-05-01T04:38:25.805Z",
+  "retry_count": 2
+}

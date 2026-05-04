@@ -1,0 +1,410 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1777861237753,
+  "projectRoot": "/home/camph/htdocs/tiktokshop-php",
+  "techStack": {
+    "languages": [
+      {
+        "name": "PHP",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "composer.json"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": "composer",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "docs",
+      "src",
+      "tests"
+    ],
+    "gitBranches": {
+      "defaultBranch": "master",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "build": {
+      "path": "build",
+      "purpose": "Build output",
+      "fileCount": 1,
+      "lastAccessed": 1777861237693,
+      "keyFiles": [
+        "generate-php-sdk.php"
+      ]
+    },
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 0,
+      "lastAccessed": 1777861237719,
+      "keyFiles": []
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 2,
+      "lastAccessed": 1777861237726,
+      "keyFiles": [
+        "ApiRegistry.php",
+        "TikTokShopClient.php"
+      ]
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 2,
+      "lastAccessed": 1777861237730,
+      "keyFiles": [
+        "ClientBootstrapTest.php",
+        "ReadmeUsageTest.php"
+      ]
+    },
+    "vendor": {
+      "path": "vendor",
+      "purpose": "Third-party code",
+      "fileCount": 1,
+      "lastAccessed": 1777861237731,
+      "keyFiles": [
+        "autoload.php"
+      ]
+    },
+    "src/Api": {
+      "path": "src/Api",
+      "purpose": "API routes",
+      "fileCount": 65,
+      "lastAccessed": 1777861237740,
+      "keyFiles": [
+        "VersionedApi.php",
+        "analyticsV202405Api.php",
+        "analyticsV202406Api.php"
+      ]
+    },
+    "src/Config": {
+      "path": "src/Config",
+      "purpose": "Configuration files",
+      "fileCount": 2,
+      "lastAccessed": 1777861237740,
+      "keyFiles": [
+        "ClientConfig.php",
+        "Credentials.php"
+      ]
+    },
+    "vendor/bin": {
+      "path": "vendor/bin",
+      "purpose": "Executable scripts",
+      "fileCount": 2,
+      "lastAccessed": 1777861237745,
+      "keyFiles": [
+        "php-parse",
+        "phpunit"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "README.md",
+      "accessCount": 12,
+      "lastAccessed": 1777610157819,
+      "type": "file"
+    },
+    {
+      "path": "tests/Integration/ClientApiRegistryTest.php",
+      "accessCount": 11,
+      "lastAccessed": 1777610065138,
+      "type": "file"
+    },
+    {
+      "path": "src/ApiRegistry.php",
+      "accessCount": 10,
+      "lastAccessed": 1777608735885,
+      "type": "file"
+    },
+    {
+      "path": "composer.json",
+      "accessCount": 9,
+      "lastAccessed": 1777526569158,
+      "type": "file"
+    },
+    {
+      "path": "src/Auth/AccessToken.php",
+      "accessCount": 9,
+      "lastAccessed": 1777609383043,
+      "type": "file"
+    },
+    {
+      "path": "src/TikTokShopClient.php",
+      "accessCount": 8,
+      "lastAccessed": 1777610124395,
+      "type": "file"
+    },
+    {
+      "path": "tests/Unit/AccessTokenToolTest.php",
+      "accessCount": 7,
+      "lastAccessed": 1777609414178,
+      "type": "file"
+    },
+    {
+      "path": "tests/ReadmeUsageTest.php",
+      "accessCount": 6,
+      "lastAccessed": 1777610066453,
+      "type": "file"
+    },
+    {
+      "path": "tests/ClientBootstrapTest.php",
+      "accessCount": 5,
+      "lastAccessed": 1777609385510,
+      "type": "file"
+    },
+    {
+      "path": "src/Auth/AccessTokenTool.php",
+      "accessCount": 4,
+      "lastAccessed": 1777608979977,
+      "type": "file"
+    },
+    {
+      "path": "src/Api/sellerV202309Api.php",
+      "accessCount": 4,
+      "lastAccessed": 1777610110796,
+      "type": "file"
+    },
+    {
+      "path": "src/Infrastructure/Http/HttpTransport.php",
+      "accessCount": 3,
+      "lastAccessed": 1777608832101,
+      "type": "file"
+    },
+    {
+      "path": "src/Api/productV202309Api.php",
+      "accessCount": 3,
+      "lastAccessed": 1777608916630,
+      "type": "file"
+    },
+    {
+      "path": "tests/Unit/RequestSignerTest.php",
+      "accessCount": 3,
+      "lastAccessed": 1777608989074,
+      "type": "file"
+    },
+    {
+      "path": "src/Api/authorizationV202309Api.php",
+      "accessCount": 3,
+      "lastAccessed": 1777610107103,
+      "type": "file"
+    },
+    {
+      "path": "nodejs_sdk/api.ts",
+      "accessCount": 2,
+      "lastAccessed": 1777522367538,
+      "type": "file"
+    },
+    {
+      "path": "src/Client.php",
+      "accessCount": 2,
+      "lastAccessed": 1777522367846,
+      "type": "file"
+    },
+    {
+      "path": "src/Resource.php",
+      "accessCount": 2,
+      "lastAccessed": 1777522368146,
+      "type": "file"
+    },
+    {
+      "path": "nodejs_sdk/README.md",
+      "accessCount": 2,
+      "lastAccessed": 1777522381043,
+      "type": "file"
+    },
+    {
+      "path": "src/Api/ProductV202309Api.php",
+      "accessCount": 2,
+      "lastAccessed": 1777524743011,
+      "type": "file"
+    },
+    {
+      "path": "src/Api/VersionedApi.php",
+      "accessCount": 2,
+      "lastAccessed": 1777608793580,
+      "type": "file"
+    },
+    {
+      "path": "src/Infrastructure/Http/RequestContext.php",
+      "accessCount": 2,
+      "lastAccessed": 1777608832287,
+      "type": "file"
+    },
+    {
+      "path": "src/Config/ClientConfig.php",
+      "accessCount": 2,
+      "lastAccessed": 1777608905744,
+      "type": "file"
+    },
+    {
+      "path": "src/Config/Credentials.php",
+      "accessCount": 2,
+      "lastAccessed": 1777608906023,
+      "type": "file"
+    },
+    {
+      "path": "src/Api/authorizationV202401Api.php",
+      "accessCount": 2,
+      "lastAccessed": 1777610108329,
+      "type": "file"
+    },
+    {
+      "path": "src/Api/authorizationV202403Api.php",
+      "accessCount": 2,
+      "lastAccessed": 1777610109546,
+      "type": "file"
+    },
+    {
+      "path": "src/Resources/Product.php",
+      "accessCount": 1,
+      "lastAccessed": 1777520335887,
+      "type": "file"
+    },
+    {
+      "path": "tests/Resources/ProductTest.php",
+      "accessCount": 1,
+      "lastAccessed": 1777520335956,
+      "type": "file"
+    },
+    {
+      "path": "tests/TestResource.php",
+      "accessCount": 1,
+      "lastAccessed": 1777520350684,
+      "type": "file"
+    },
+    {
+      "path": "src/Resources/Authorization.php",
+      "accessCount": 1,
+      "lastAccessed": 1777520483317,
+      "type": "file"
+    },
+    {
+      "path": "tests/Resources/AuthorizationTest.php",
+      "accessCount": 1,
+      "lastAccessed": 1777520483527,
+      "type": "file"
+    },
+    {
+      "path": "nodejs_sdk/index.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777522367448,
+      "type": "file"
+    },
+    {
+      "path": "nodejs_sdk/client/index.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777522380698,
+      "type": "file"
+    },
+    {
+      "path": "nodejs_sdk/api/apis.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777522380798,
+      "type": "file"
+    },
+    {
+      "path": "nodejs_sdk/client/token.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777523355873,
+      "type": "file"
+    },
+    {
+      "path": "nodejs_sdk/client/client.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777523355939,
+      "type": "file"
+    },
+    {
+      "path": "nodejs_sdk/client/config.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777523356165,
+      "type": "file"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-04-30-php-sdk-replacement.md",
+      "accessCount": 1,
+      "lastAccessed": 1777523581740,
+      "type": "file"
+    },
+    {
+      "path": "phpunit.xml",
+      "accessCount": 1,
+      "lastAccessed": 1777523593104,
+      "type": "file"
+    },
+    {
+      "path": "src/Exception/ApiException.php",
+      "accessCount": 1,
+      "lastAccessed": 1777524594075,
+      "type": "file"
+    },
+    {
+      "path": "src/Infrastructure/Auth/RequestSigner.php",
+      "accessCount": 1,
+      "lastAccessed": 1777524595221,
+      "type": "file"
+    },
+    {
+      "path": "tests/Parity/ApiParityTest.php",
+      "accessCount": 1,
+      "lastAccessed": 1777524611627,
+      "type": "file"
+    },
+    {
+      "path": "nodejs_sdk/api/authorizationV202403Api.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777608815336,
+      "type": "file"
+    },
+    {
+      "path": "nodejs_sdk/api/authorizationV202312Api.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777608815529,
+      "type": "file"
+    },
+    {
+      "path": "nodejs_sdk/api/authorizationV202309Api.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777608815582,
+      "type": "file"
+    },
+    {
+      "path": "nodejs_sdk/api/sellerV202309Api.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777610009709,
+      "type": "file"
+    },
+    {
+      "path": "nodejs_sdk/api/authorizationV202401Api.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777610009818,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

@@ -1,0 +1,17 @@
+{
+  "agents": [
+    {
+      "agent_id": "a26e5d7b9cceddd84",
+      "agent_type": "Plan",
+      "started_at": "2026-04-30T03:39:24.609Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-04-30T03:40:28.486Z",
+      "duration_ms": 63877
+    }
+  ],
+  "total_spawned": 1,
+  "total_completed": 1,
+  "total_failed": 0,
+  "last_updated": "2026-04-30T03:40:28.588Z"
+}

@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"ls \\\"/home/camph/htdocs/tiktokshop-php/vendor/bin\\\" && \\\"/home/camph/htdocs/tiktokshop-php/vendor/bin/phpunit\\\" --filter \\\"AccessTokenToolTest|ClientBootstrapTest|ClientApiRegistryTest|Rea...",
+  "error": "Exit code 1\nphp-parse\nphpunit\nPHPUnit 9.6.34 by Sebastian Bergmann and contributors.\n\nCannot open file \"/home/camph/htdocs/tiktokshop-php/.claude/worktrees/agent-a61113c30eb790e6d/vendor/autoload.php\".",
+  "timestamp": "2026-05-01T04:25:23.956Z",
+  "retry_count": 3
+}

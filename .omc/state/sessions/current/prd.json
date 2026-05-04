@@ -1,0 +1,60 @@
+{
+  "task": "Replace the existing PHP TikTok Shop SDK with a new PHP-first SDK that achieves full parity with the Node SDK in nodejs_sdk while intentionally dropping backward compatibility with the current PHP SDK.",
+  "stories": [
+    {
+      "id": "US-001",
+      "title": "Lay down the new SDK package structure and entrypoints",
+      "priority": 1,
+      "passes": true,
+      "acceptanceCriteria": [
+        "composer.json autoload points at the new PHP SDK namespace and matches the replacement architecture",
+        "A new root client entrypoint exists under src/ and does not depend on the legacy magic-resource architecture",
+        "Legacy entrypoint files src/Client.php and src/Resource.php are removed or no longer define the public SDK contract"
+      ]
+    },
+    {
+      "id": "US-002",
+      "title": "Implement shared infrastructure for config, signing, transport, and exception handling",
+      "priority": 2,
+      "passes": true,
+      "acceptanceCriteria": [
+        "The new SDK has explicit config/value objects for app key, app secret, base URL, and access token state",
+        "Request signing logic is implemented in a dedicated infrastructure class and covered by focused tests",
+        "HTTP execution and error mapping are implemented without relying on the legacy Resource base class"
+      ]
+    },
+    {
+      "id": "US-003",
+      "title": "Expose a PHP-first client surface over versioned API classes",
+      "priority": 3,
+      "passes": true,
+      "acceptanceCriteria": [
+        "A PHP-first client exposes grouped/versioned API classes derived from the Node SDK layout",
+        "Token helper functionality equivalent to nodejs_sdk/client/token.ts exists in the new PHP SDK",
+        "The public API can construct and call a versioned Product API without using legacy magic properties"
+      ]
+    },
+    {
+      "id": "US-004",
+      "title": "Generate or port the versioned API surface from the Node SDK",
+      "priority": 4,
+      "passes": true,
+      "acceptanceCriteria": [
+        "The new PHP SDK includes versioned API classes corresponding to the Node SDK api directory",
+        "The new PHP SDK includes model or payload support needed by those API classes",
+        "At least one broad parity test verifies the generated/ported API registry matches the Node SDK API file set"
+      ]
+    },
+    {
+      "id": "US-005",
+      "title": "Replace legacy tests and docs with the new SDK contract",
+      "priority": 5,
+      "passes": true,
+      "acceptanceCriteria": [
+        "Legacy tests depending on Client/Resource magic architecture are replaced or updated for the new SDK",
+        "README usage examples show the new PHP-first client and no longer advertise the removed legacy API",
+        "PHPUnit passes for the new SDK test suite"
+      ]
+    }
+  ]
+}

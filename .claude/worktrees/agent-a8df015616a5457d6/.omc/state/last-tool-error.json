@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"rg -n \\\"class Client|class Resource|__get|__call|new Client\\\\(|EcomPHP\\\\\\\\TiktokShop\\\\\\\\Client|EcomPHP\\\\\\\\TiktokShop\\\\\\\\Resource|->product\\\\(|->Product\\\\(\\\" \\\"/home/camph/htdocs/tiktokshop...",
+  "error": "Exit code 2\nregex parse error:\n    class Client|class Resource|__get|__call|new Client\\(|EcomPHP\\TiktokShop\\Client|EcomPHP\\TiktokShop\\Resource|->product\\(|->Product\\(\n                                                                 ^^\nerror: unrecognized escape sequence",
+  "timestamp": "2026-04-30T05:04:29.544Z",
+  "retry_count": 2
+}

@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"python - <<'PY'\\nimport requests, re\\nfrom bs4 import BeautifulSoup\\nurl='https://partner.tiktokshop.com/docv2/page/get-authorized-category-assets-202405'\\nhtml=requests.get(url, timeout=2...",
+  "error": "Exit code 1\nTraceback (most recent call last):\n  File \"<stdin>\", line 1, in <module>\nModuleNotFoundError: No module named 'requests'",
+  "timestamp": "2026-04-30T03:47:12.078Z",
+  "retry_count": 1
+}

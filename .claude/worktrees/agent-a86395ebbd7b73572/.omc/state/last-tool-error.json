@@ -1,0 +1,7 @@
+{
+  "tool_name": "mcp__plugin_oh-my-claudecode_t__ast_grep_search",
+  "tool_input_preview": "{\"pattern\":\"catch ($E) { }\",\"language\":\"javascript\",\"path\":\"/home/camph/htdocs/tiktokshop-php\",\"context\":1,\"maxResults\":20}",
+  "error": "MCP error -32000: Connection closed",
+  "timestamp": "2026-05-01T04:20:53.373Z",
+  "retry_count": 1
+}

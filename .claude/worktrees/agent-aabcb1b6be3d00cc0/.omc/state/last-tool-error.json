@@ -1,0 +1,7 @@
+{
+  "tool_name": "Read",
+  "tool_input_preview": "{\"file_path\":\"/home/camph/htdocs/tiktokshop-php/.claude/worktrees/agent-aabcb1b6be3d00cc0/src/Auth/AccessToken.php\",\"offset\":1,\"limit\":400,\"pages\":\"1\"}",
+  "error": "File does not exist. Note: your current working directory is /home/camph/htdocs/tiktokshop-php/.claude/worktrees/agent-aabcb1b6be3d00cc0.",
+  "timestamp": "2026-05-01T04:18:50.712Z",
+  "retry_count": 2
+}

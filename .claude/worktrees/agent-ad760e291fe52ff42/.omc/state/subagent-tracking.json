@@ -1,0 +1,17 @@
+{
+  "agents": [
+    {
+      "agent_id": "ad760e291fe52ff42",
+      "agent_type": "oh-my-claudecode:document-specialist",
+      "started_at": "2026-04-30T03:46:14.473Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-04-30T03:49:17.553Z",
+      "duration_ms": 183080
+    }
+  ],
+  "total_spawned": 1,
+  "total_completed": 1,
+  "total_failed": 0,
+  "last_updated": "2026-04-30T03:49:17.655Z"
+}

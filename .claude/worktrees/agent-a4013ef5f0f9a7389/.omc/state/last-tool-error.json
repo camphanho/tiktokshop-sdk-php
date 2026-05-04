@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"php \\\"/home/camph/htdocs/tiktokshop-php/vendor/bin/phpunit\\\" --configuration \\\"/home/camph/htdocs/tiktokshop-php/.claude/worktrees/agent-a4013ef5f0f9a7389/phpunit.xml\\\"\",\"timeout\":120000,\"...",
+  "error": "Exit code 1\nPHPUnit 9.6.34 by Sebastian Bergmann and contributors.\n\nCannot open file \"/home/camph/htdocs/tiktokshop-php/.claude/worktrees/agent-a4013ef5f0f9a7389/vendor/autoload.php\".",
+  "timestamp": "2026-04-30T04:55:13.794Z",
+  "retry_count": 3
+}

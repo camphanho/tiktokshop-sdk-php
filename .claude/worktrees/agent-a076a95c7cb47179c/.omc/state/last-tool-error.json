@@ -1,0 +1,7 @@
+{
+  "tool_name": "Read",
+  "tool_input_preview": "{\"file_path\":\"/home/camph/htdocs/tiktokshop-php/.claude/worktrees/agent-a076a95c7cb47179c/nodejs_sdk/api/AuthorizationApi.ts\",\"offset\":0,\"limit\":4000,\"pages\":\"1\"}",
+  "error": "File does not exist. Note: your current working directory is /home/camph/htdocs/tiktokshop-php/.claude/worktrees/agent-a076a95c7cb47179c.",
+  "timestamp": "2026-04-30T04:38:24.476Z",
+  "retry_count": 8
+}
